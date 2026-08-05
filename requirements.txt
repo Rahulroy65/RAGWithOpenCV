@@ -1,0 +1,8 @@
+streamlit>=1.40,<2
+openai>=1.55,<3
+opencv-python-headless>=4.10,<5
+pypdf>=5,<7
+Pillow>=10,<13
+numpy>=1.26,<3
+scikit-learn>=1.5,<2
+pytesseract>=0.3.13,<1
